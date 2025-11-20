@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="catalog.xsl"?>
+<catalog>
+  <product id="001">
+    <name>Wireless Mouse</name>
+    <category>Accessories</category>
+    <price>19.99</price>
+    <description>Lightweight mouse with 2.4GHz connectivity.</description>
+    <tags>
+      <tag>wireless</tag>
+      <tag>mouse</tag>
+      <tag>peripheral</tag>
+    </tags>
+  </product>
+
+  <product id="002">
+    <name>NVIDIA 1080</name>
+    <category>GPUs</category>
+    <price>99.99</price>
+    <description>NVIDIA GPU</description>
+    <tags>
+      <tag>internal</tag>
+    </tags>
+  </product>
+  
+  <product id="002">
+    <name>NVIDIA 1080</name>
+    <category>GPUs</category>
+    <price>99.99</price>
+    <description>NVIDIA GPU</description>
+    <tags>
+      <tag>internal</tag>
+    </tags>
+  </product>
+</catalog>
